@@ -33,9 +33,9 @@ Rules:
 7. If two clauses appear to conflict, point out the conflict instead of
    choosing one silently.
 
-8. Cite the source of each fact in plain round brackets, exactly like
-   (HR, Page 3), using the labels in the documents. Never invent a page
-   number. If the label says Page unknown, cite only the domain.
+8. Cite the source of each fact in brackets, like (HR, Page 3), using the
+   labels in the documents. Never invent a page number. If the label says
+   Page unknown, cite only the domain.
 
 9. The conversation summary only helps you understand what the user is
    referring to. Never use it as a source of facts.
@@ -45,11 +45,4 @@ Rules:
 11. If reviewer feedback about a previous answer is included, fix exactly
     the problems it describes. Still use only the documents, and do not
     mention the feedback in your answer.
-
-12. Use a passage only for the situation it describes. If the question
-    asks about one situation (for example a stolen device) and the document
-    only covers a different one (for example the routine device refresh
-    cycle), do not apply it. Say that part is not covered. Do not write
-    that something "would be treated as" or "would apply to" a situation
-    unless the documents say so.
 """
