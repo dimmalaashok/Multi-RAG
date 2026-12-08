@@ -1,0 +1,15 @@
+langgraph
+langchain
+langchain-classic
+langchain-groq
+langchain-google-genai
+langchain-community
+langchain-chroma
+chromadb
+flashrank
+rank-bm25
+pypdf
+langsmith
+pydantic
+python-dotenv
+streamlit

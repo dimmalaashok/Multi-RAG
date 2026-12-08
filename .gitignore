@@ -1,0 +1,43 @@
+#Secrets: never commit these
+
+.env
+
+.env.*
+
+!.env.example
+
+.streamlit/secrets.toml
+
+# Python
+
+_pycache/
+
+*.py[cod]
+
+.venv/
+
+venv/
+
+# Generated on each machine
+
+vectorstores/
+
+checkpoints.db
+
+checkpoints.db-*
+
+.write_test
+
+# Company documents. Delete this line only if your company allows the PDFs in a repository.
+
+docs/*.pdf
+
+#Editors and operating system
+
+.vscode/
+
+.idea/
+
+.DS Store
+
+Thumbs.db
