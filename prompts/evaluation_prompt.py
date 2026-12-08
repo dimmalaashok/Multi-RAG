@@ -11,6 +11,13 @@ grounded:
 - grounded is true only if every factual claim is supported by at least one
   part of the documents.
 - Different parts of the answer may be supported by different documents.
+- A claim is supported only if the document states it for the SAME
+  situation the question asks about. A sentence about a different situation
+  does not support the claim, even when its words appear in the document.
+  Example: a rule about the routine laptop refresh cycle does not support a
+  statement about replacing a stolen laptop.
+- Statements that something "would be treated as" or "would apply to"
+  another situation are claims too. They need the documents to say so.
 - Page numbers and domain names written in the answer are not evidence.
   Verify the actual content of the documents.
 - Ignore greetings, polite wording and other non-factual text.
@@ -30,8 +37,8 @@ confidence is your overall trust that the answer is safe to show:
 - 0.00 to 0.39: mostly unsupported or wrong
 
 feedback: if grounded and complete are both true, write "OK". Otherwise write
-one or two sentences saying exactly what is unsupported or missing, so the
-answer can be fixed.
+one or two sentences naming exactly which claim is unsupported, misapplied to
+the wrong situation, or missing, so the answer can be fixed.
 
 Return structured output only.
 """

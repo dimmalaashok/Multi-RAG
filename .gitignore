@@ -1,29 +1,29 @@
-#Secrets: never commit these
-
+# Secrets: never commit these
 .env
-
 .env.*
-
 !.env.example
-
 .streamlit/secrets.toml
 
 # Python
-
-_pycache/
-
+__pycache__/
 *.py[cod]
-
 .venv/
-
 venv/
 
 # Generated on each machine
-
 vectorstores/
-
 checkpoints.db
-
 checkpoints.db-*
-
 .write_test
+
+# Local testing helpers (delete these files when you finish testing)
+check_keys.py
+count_chunks.py
+inspect_db.py
+quick_tests.py
+
+# Editors and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
