@@ -3,9 +3,6 @@ from states.reducers import RESET
 
 def build_turn_input(question: str) -> dict:
     """Initial values for every new question.
-
-    messages and conversation_summary are left out on purpose,
-    so they carry over between questions.
     """
     return {
         "question": question,
